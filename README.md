@@ -1,16 +1,35 @@
-# React + Vite
+# Zane.AI — React + Vite + Tailwind CSS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, component-based rebuild of my **Zane.AI** USERDES prototype for Web Programming (Activity 6). Styled with Tailwind CSS to match the original dark neon-indigo and magenta interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Login & Sign Up Screen (`AuthCard.jsx`):** Controlled authentication form with mode switching, empty-field validation, and instant demo sign-in.
+- **Interactive Dialogue Stage (`DialogueBox.jsx`):** Character nameplate, gradient dialogue box, previous/next slide navigation arrows, and a live chat input bar.
+- **Sliding Ruled-Notebook Drawer (`NotesDrawer.jsx` & `NoteItem.jsx`):** Pull-tab drawer with custom square checkboxes, inline note editing, adding/deleting tasks, and **All / Active / Done** filter tabs.
 
-## React Compiler
+## React Concepts Applied
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Component Architecture (`src/components/`):** Split into 4 reusable components (`AuthCard`, `DialogueBox`, `NotesDrawer`, and `NoteItem`).
+- **Props & Object Destructuring:** Passes state values and event handlers cleanly from `App.jsx` to child components.
+- **Dynamic List Rendering:** Uses `.map()` with unique `key` props (`key={note.id}`) to render task rows from an array of objects.
+- **State Management (`useState` & Lifting State Up):** Manages authentication status, dialogue slides, drawer visibility, note items, and active filter tabs.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Framework:** React 19 + Vite
+- **Styling:** Tailwind CSS (`@tailwindcss/vite`)
+- **Version Control:** Git & GitHub
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── AuthCard.jsx
+│   ├── DialogueBox.jsx
+│   ├── NoteItem.jsx
+│   └── NotesDrawer.jsx
+├── App.jsx
+├── index.css
+└── main.jsx
