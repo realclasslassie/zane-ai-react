@@ -1,35 +1,25 @@
-# Zane.AI — React + Vite + Tailwind CSS
+# Zane.AI (React + Tailwind)
 
-An interactive, component-based rebuild of my **Zane.AI** USERDES prototype for Web Programming (Activity 6). Styled with Tailwind CSS to match the original dark neon-indigo and magenta interface.
+An interactive rebuild of my **Zane.AI** USERDES design for Web Programming (Activity 6), built with React, Vite, and Tailwind CSS.
 
-## Features
+## What It Does
+- **Login & Sign Up (`AuthCard.jsx`):** Checks for empty inputs and lets you switch between Login, Sign Up, or a quick Microsoft demo sign-in.
+- **Zane's Chat Stage (`DialogueBox.jsx`):** Lets you send messages to Zane and flip through replies using the left and right arrows.
+- **Sliding Notes Notebook (`NotesDrawer.jsx` & `NoteItem.jsx`):** Opens from the triangle pull-tab on the right so you can check off, edit, add, delete, and filter tasks (**All**, **Active**, **Done**).
 
-- **Login & Sign Up Screen (`AuthCard.jsx`):** Controlled authentication form with mode switching, empty-field validation, and instant demo sign-in.
-- **Interactive Dialogue Stage (`DialogueBox.jsx`):** Character nameplate, gradient dialogue box, previous/next slide navigation arrows, and a live chat input bar.
-- **Sliding Ruled-Notebook Drawer (`NotesDrawer.jsx` & `NoteItem.jsx`):** Pull-tab drawer with custom square checkboxes, inline note editing, adding/deleting tasks, and **All / Active / Done** filter tabs.
+## React Concepts Used
+- **Components (`src/components/`):** Split the screen into 4 separate files instead of putting everything in `App.jsx`.
+- **Props:** Passed data and button clicks from `App.jsx` down into the child components.
+- **`.map()` & `key`:** Displayed the notes list automatically from an array of objects.
+- **`useState`:** Kept track of login status, chat messages, open/closed drawer state, notes, and filter tabs.
 
-## React Concepts Applied
+## How to Run
+```bash
+git clone [https://github.com/realclasslassie/zane-ai-react.git](https://github.com/realclasslassie/zane-ai-react.git)
+cd zane-ai-react
+npm install
+npm run dev
+```
 
-- **Component Architecture (`src/components/`):** Split into 4 reusable components (`AuthCard`, `DialogueBox`, `NotesDrawer`, and `NoteItem`).
-- **Props & Object Destructuring:** Passes state values and event handlers cleanly from `App.jsx` to child components.
-- **Dynamic List Rendering:** Uses `.map()` with unique `key` props (`key={note.id}`) to render task rows from an array of objects.
-- **State Management (`useState` & Lifting State Up):** Manages authentication status, dialogue slides, drawer visibility, note items, and active filter tabs.
-
-## Tech Stack
-
-- **Framework:** React 19 + Vite
-- **Styling:** Tailwind CSS (`@tailwindcss/vite`)
-- **Version Control:** Git & GitHub
-
-## Project Structure
-
-```text
-src/
-├── components/
-│   ├── AuthCard.jsx
-│   ├── DialogueBox.jsx
-│   ├── NoteItem.jsx
-│   └── NotesDrawer.jsx
-├── App.jsx
-├── index.css
-└── main.jsx
+## Author
+**Kimie Lorine P. Escamos** — BSIT (IT251), Asia Pacific College
