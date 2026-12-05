@@ -90,7 +90,7 @@ export default function NotesDrawer({
         }}
       >
         {/* Drawer Header */}
-        <div className="px-3 pt-3 pb-2 sm:px-4 sm:pt-5 sm:pb-2.5 shrink-0">
+        <div className="px-3 pt-3 pb-2 sm:px-4 sm:pt-5 sm:pb-2.5 shrink-0 border-b border-white/25">
           <div className="flex items-center justify-between mb-2">
             <h2 className="m-0 text-xs sm:text-base md:text-lg font-bold tracking-wider text-white underline underline-offset-4 decoration-2">
               NOTES
@@ -119,16 +119,16 @@ export default function NotesDrawer({
           </div>
         </div>
 
-        {/* Ruled Notebook Body with Dynamic .map() List */}
+        {/* Ruled Notebook Body (28px horizontal rules matching NoteItem line-height) */}
         <div
-          className="flex-1 overflow-y-auto"
+          className="flex-1 overflow-y-auto relative"
           style={{
             backgroundImage:
-              "repeating-linear-gradient(to bottom, transparent 0, transparent 35px, rgba(255, 255, 255, 0.25) 35px, rgba(255, 255, 255, 0.25) 36px)",
+              "repeating-linear-gradient(to bottom, transparent 0, transparent 27px, rgba(255, 255, 255, 0.25) 27px, rgba(255, 255, 255, 0.25) 28px)",
           }}
         >
           {filteredNotes.length === 0 ? (
-            <p className="px-3 py-4 text-[10px] sm:text-xs text-white/75 italic">
+            <p className="px-4 leading-[28px] text-[10px] sm:text-xs text-white/75 italic">
               No notes in this view.
             </p>
           ) : (
